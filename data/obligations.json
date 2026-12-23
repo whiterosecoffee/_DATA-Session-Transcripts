@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "process_bite": "BP:B:0014",
-  "coverage": {"corpus":"current-bitepattern-thread","state":"partial","message_inventory_complete":false,"registered_source_anchors":14,"populated_bite_objects":19,"verified_source_offsets":0,"warning":"Selected anchors only; no full immutable transcript supplied. Numeric counters are prototype inventory values."},
+  "coverage": {"corpus":"current-bitepattern-thread","state":"partial","message_inventory_complete":false,"registered_source_anchors":15,"populated_bite_objects":19,"verified_source_offsets":0,"warning":"Selected anchors only; no full immutable transcript supplied. Numeric counters are prototype inventory values."},
   "next": [
     {"id":"OBL-001","status":"open","priority":"critical","task":"Obtain authorized full transcript and immutable source identifier; index all turns, including omitted assistant and user responses, with true passage offsets."},
     {"id":"OBL-002","status":"open","priority":"high","task":"Run JSON Schema validation and a referential-integrity/dependency/coverage audit; keep results as evidence not inference."},
