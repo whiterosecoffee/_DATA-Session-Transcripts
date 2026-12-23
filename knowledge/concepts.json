@@ -1,0 +1,29 @@
+{
+ "schema_version":"0.1.0","status":"provisional_synthesis","source_basis":"currently accessible cumulative conversation context and prior analysis; exact historical passages not verified","items":[
+ {"id":"BP:K:001","name":"Current/desired capability delta","document":"01-foundations.md","links":["BP:K:005","BP:K:012","BP:K:017"]},
+ {"id":"BP:K:002","name":"Participant sovereignty","document":"01-foundations.md","links":["BP:K:003","BP:K:013","BP:K:019"]},
+ {"id":"BP:K:003","name":"Decoupled governed contracts","document":"01-foundations.md","links":["BP:K:004","BP:K:006","BP:K:010"]},
+ {"id":"BP:K:004","name":"Portable organizational investment","document":"01-foundations.md","links":["BP:K:005","BP:K:011"]},
+ {"id":"BP:K:005","name":"Gap closure options","document":"01-foundations.md","links":["BP:K:001","BP:K:017"]},
+ {"id":"BP:K:006","name":"Microsoft and multi-provider route","document":"01-foundations.md","links":["BP:K:003","BP:K:010"]},
+ {"id":"BP:K:007","name":"Atomic composable Bite","document":"02-ontology-runtime.md","links":["BP:K:008","BP:K:009"]},
+ {"id":"BP:K:008","name":"Versioned bindings/overlays","document":"02-ontology-runtime.md","links":["BP:K:007","BP:K:011","BP:K:012"]},
+ {"id":"BP:K:009","name":"Pre-runtime preparation","document":"02-ontology-runtime.md","links":["BP:K:010","BP:K:013"]},
+ {"id":"BP:K:010","name":"Agentic reasoning and enforcement","document":"02-ontology-runtime.md","links":["BP:K:009","BP:K:013"]},
+ {"id":"BP:K:011","name":"Reusable shared state and snapshots","document":"02-ontology-runtime.md","links":["BP:K:008","BP:K:012"]},
+ {"id":"BP:K:012","name":"Recursive actual/desired twins","document":"02-ontology-runtime.md","links":["BP:K:001","BP:K:017"]},
+ {"id":"BP:K:013","name":"Collective intent and cells","document":"03-organization-governance.md","links":["BP:K:014","BP:K:016"]},
+ {"id":"BP:K:014","name":"Contextual intervention","document":"03-organization-governance.md","links":["BP:K:013","BP:K:015"]},
+ {"id":"BP:K:015","name":"Worker-owned skill evidence","document":"03-organization-governance.md","links":["BP:K:014","BP:K:016"]},
+ {"id":"BP:K:016","name":"Human specialist participation","document":"03-organization-governance.md","links":["BP:K:019","BP:K:013"]},
+ {"id":"BP:K:017","name":"Ghost nodes","document":"03-organization-governance.md","links":["BP:K:001","BP:K:005","BP:K:024"]},
+ {"id":"BP:K:018","name":"Supply chain federation","document":"03-organization-governance.md","links":["BP:K:022","BP:K:023"]},
+ {"id":"BP:K:019","name":"Principal-governed Representative Twin","document":"04-representatives-commerce.md","links":["BP:K:020","BP:K:021","BP:K:022","BP:K:016"],"prototype_bites":["BP:B:0007","BP:B:0008"]},
+ {"id":"BP:K:020","name":"Presentation and entitlement separation","document":"04-representatives-commerce.md","links":["BP:K:019","BP:K:022"],"prototype_bites":["BP:B:0016"]},
+ {"id":"BP:K:021","name":"Demand twin and solicitation","document":"04-representatives-commerce.md","links":["BP:K:022","BP:K:023"],"prototype_bites":["BP:B:0009","BP:B:0017"]},
+ {"id":"BP:K:022","name":"Exchange and negotiation contract","document":"04-representatives-commerce.md","links":["BP:K:019","BP:K:023"],"prototype_bites":["BP:B:0010","BP:B:0011"]},
+ {"id":"BP:K:023","name":"Anticipatory collective demand","document":"04-representatives-commerce.md","links":["BP:K:021","BP:K:018"],"prototype_bites":["BP:B:0019"]},
+ {"id":"BP:K:024","name":"Synthetic restaurant example","document":"04-representatives-commerce.md","links":["BP:K:017","BP:K:020","BP:K:022"],"prototype_bites":["BP:B:0001","BP:B:0002","BP:B:0004","BP:B:0005","BP:B:0013"]},
+ {"id":"BP:K:025","name":"Repeated market analysis stress test","document":"05-evidence-open-questions.md","links":["BP:K:009","BP:K:010","BP:K:013"]}
+ ]
+}
