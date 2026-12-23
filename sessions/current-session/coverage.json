@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1.0",
+  "session": "current-bitepattern-thread",
+  "scope": "visible current-chat continuation since repository selection discussion",
+  "status": "partial_source_available",
+  "certified_complete": false,
+  "full_verbatim_export": false,
+  "publication": "public repository; verbatim source and personal details intentionally not published",
+  "source_access": {
+    "visible_user_requests_in_this_continuation": 12,
+    "tool_calls_full_session_available_as_raw_export": false,
+    "prior_long_conversation_full_text_available_as_export": false,
+    "stable_original_message_ids_available": false,
+    "original_timestamp_per_turn_available": false
+  },
+  "index_file": "sessions/current-session/user-turn-index.md",
+  "blocking_gaps": [
+    "No complete raw session export interface exposed to this assistant",
+    "No guarantee that older raw turns or attachments are present in active context",
+    "Exact source message offsets cannot be certified",
+    "Full transcript may include private information inappropriate for this public repository"
+  ],
+  "coverage_rule": "Never substitute remembered summaries or generated reconstructions for original turns; coverage only reaches 100 percent after a full immutable source ledger can be reconciled against a complete original record. Semantic extraction coverage is separately audited."
+}
