@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "process_bite": "BP:B:0014",
+  "coverage": {"corpus":"current-bitepattern-thread","state":"partial","message_inventory_complete":false,"registered_source_anchors":14,"populated_bite_objects":19,"verified_source_offsets":0,"warning":"Selected anchors only; no full immutable transcript supplied. Numeric counters are prototype inventory values."},
+  "next": [
+    {"id":"OBL-001","status":"open","priority":"critical","task":"Obtain authorized full transcript and immutable source identifier; index all turns, including omitted assistant and user responses, with true passage offsets."},
+    {"id":"OBL-002","status":"open","priority":"high","task":"Run JSON Schema validation and a referential-integrity/dependency/coverage audit; keep results as evidence not inference."},
+    {"id":"OBL-003","status":"open","priority":"high","task":"Reconcile source BP-CORE-001..029 from a supplied corpus rather than reconstructing from assistant summaries."},
+    {"id":"OBL-004","status":"open","priority":"high","task":"Second-pass deep extraction of Representative Twin, Relationship Twin, Demand Twin and Exchange Twin with user-versus-assistant authority and explicit revisions."},
+    {"id":"OBL-005","status":"open","priority":"medium","task":"Explore schema-as-Bite self-description, numeric dependency ordering, safe self-reference and cross-version migration without assuming current fixture is a proof."},
+    {"id":"OBL-006","status":"open","priority":"medium","task":"Assess optional generated GitHub Wiki after corpus and links are stable; preserve JSON in main repository as canonical."}
+  ],
+  "decisions": [
+    {"id":"DEC-001","status":"provisional","statement":"GitHub repository Markdown plus JSON is initial canonical working surface, not Wiki."},
+    {"id":"DEC-002","status":"provisional","statement":"Never equate a concept graph demo or valid JSON with validated marketplace capability or legal authority."}
+  ]
+}

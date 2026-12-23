@@ -1,0 +1,28 @@
+{
+  "$schema": "https://<scrubbed-url-domain>/draft/2020-12/schema",
+  "$id": "https://<scrubbed-url-domain>/bitepattern/schemas/source-pointer.schema.json",
+  "title": "Source register (prototype)",
+  "type": "object", "required": ["version", "sources"], "additionalProperties": false,
+  "properties": {
+    "version": {"const": "0.1.0"},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}}
+  },
+  "$defs": {
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "speaker", "session", "turn", "anchor", "locator_status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^SRC:(U|A):[0-9]{3}$"},
+        "speaker": {"enum": ["user", "assistant"]},
+        "session": {"const": "current-bitepattern-thread"},
+        "turn": {"type": "integer", "minimum": 1},
+        "heading": {"type": "string"},
+        "section": {"type": "string"},
+        "anchor": {"type": "string", "minLength": 6},
+        "locator_status": {"enum": ["provisional", "verified"]},
+        "verbatim_location": {"type": ["string", "null"]},
+        "note": {"type": "string"}
+      }
+    }
+  }
+}

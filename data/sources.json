@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "sources": [
+    {"id":"SRC:U:001","speaker":"user","session":"current-bitepattern-thread","turn":1,"anchor":"additional type of twin, which is a representation","locator_status":"provisional","verbatim_location":null,"note":"First Representative Twin proposal; no transcript offset certified."},
+    {"id":"SRC:A:001","speaker":"assistant","session":"current-bitepattern-thread","turn":1,"heading":"BP-CORE-030","section":"30.15","anchor":"A Representative Twin is a delegated capability identity","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:002","speaker":"user","session":"current-bitepattern-thread","turn":2,"anchor":"ride preferences, music, temperature, scenic route","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:A:002","speaker":"assistant","session":"current-bitepattern-thread","turn":2,"heading":"BP-CORE-031","section":"31.14","anchor":"recurring personal preference can propagate upstream","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:003","speaker":"user","session":"current-bitepattern-thread","turn":3,"anchor":"authorized to give you a discount because you participate in a loyalty program","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:A:003","speaker":"assistant","session":"current-bitepattern-thread","turn":3,"heading":"BP-CORE-032","section":"32.6","anchor":"representative can be granted to a customer for a specific purpose","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:004","speaker":"user","session":"current-bitepattern-thread","turn":4,"anchor":"it might actually be a human principle","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:A:004","speaker":"assistant","session":"current-bitepattern-thread","turn":4,"heading":"BP-CORE-033","section":"33.4","anchor":"human interaction becomes a valuable contractual ingredient","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:005","speaker":"user","session":"current-bitepattern-thread","turn":5,"anchor":"expose a digital twin customized to that business","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:A:005","speaker":"assistant","session":"current-bitepattern-thread","turn":5,"heading":"BP-CORE-034","section":"34.3","anchor":"delegated purchasing intent","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:006","speaker":"user","session":"current-bitepattern-thread","turn":6,"anchor":"time bound contract up for bid","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:A:006","speaker":"assistant","session":"current-bitepattern-thread","turn":6,"heading":"BP-CORE-035","section":"35.6","anchor":"Five states of future demand","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:007","speaker":"user","session":"current-bitepattern-thread","turn":7,"anchor":"Creating an index. Conversations. Appropriate hierarchy","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:011","speaker":"user","session":"current-bitepattern-thread","turn":11,"anchor":"Use the data session transcripts repo","locator_status":"provisional","verbatim_location":null},
+    {"id":"SRC:U:012","speaker":"user","session":"current-bitepattern-thread","turn":12,"anchor":"working prototype with different schemas and objects","locator_status":"provisional","verbatim_location":null}
+  ]
+}
